@@ -11,3 +11,5 @@ Being new to github it took me some time to raise issue and submit pull request 
 [#235](https://github.com/codeIIEST/Algorithms/pull/235) open with some issues
 ## Thank You Note
 I am very grateful to the entire KWoC team for providing a platform for the beginners to get acquainted to open source. Participating in KWoC I have learnt the basics of github in a much better way ! 
+
+`Prateek : Thanks for the contributions Mitali. Grateful for been a mentor of yours.`
